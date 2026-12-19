@@ -358,6 +358,9 @@ create policy "media_read_member"
   on storage.objects for select to authenticated
   using (
     bucket_id = 'aa-shat-media'
+    and public.is_conversation_member(
+      '00000000-0000-4000-8000-000000000001'
+    )
   );
 
 create policy "media_insert_member"
