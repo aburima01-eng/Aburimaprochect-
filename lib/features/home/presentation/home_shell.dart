@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import '../../chat/presentation/chat_screen.dart';
+
 class HomeShell extends StatefulWidget {
   const HomeShell({super.key});
 
@@ -31,7 +33,7 @@ class _HomeShellState extends State<HomeShell> {
   Widget build(BuildContext context) {
     final wide = MediaQuery.sizeOf(context).width >= 700;
     final pages = [
-      const _WorkingScreen(title: 'الدردشات', icon: Icons.chat_bubble_outline),
+      const ChatScreen(),
       const _WorkingScreen(title: 'المكالمات', icon: Icons.call_outlined),
       const _WorkingScreen(title: 'الملف الشخصي', icon: Icons.person_outline),
       const _WorkingScreen(title: 'الإعدادات', icon: Icons.settings_outlined),
